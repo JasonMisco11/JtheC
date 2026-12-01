@@ -1,0 +1,15 @@
+# Private client brief
+public/JC Website.docx
+
+# Style data extracted from the reference site, and Superdesign scratch files
+.superdesign/website/
+.superdesign/tmp/
+
+# Local tool folders
+.remember/
+.dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
