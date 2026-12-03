@@ -1,4 +1,4 @@
-// Janelle the Creative — shared behaviour for the v2 pages.
+// Janelle the Creative — shared site behaviour.
 
 // Mobile menu
 const menuBtn = document.querySelector('.menu-btn');
