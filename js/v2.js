@@ -4,14 +4,31 @@
 const menuBtn = document.querySelector('.menu-btn');
 const nav = document.getElementById('nav');
 if (menuBtn && nav) {
+  nav.setAttribute('tabindex', '-1'); // lets the open panel take focus without outlining a link
+
+  // Blurred backdrop behind the slide-in panel (styled only on smaller screens)
+  const backdrop = document.createElement('div');
+  backdrop.className = 'nav-backdrop';
+  backdrop.setAttribute('aria-hidden', 'true');
+  document.body.append(backdrop);
+
+  const isOpen = () => menuBtn.getAttribute('aria-expanded') === 'true';
   const setOpen = open => {
+    if (open === isOpen()) return;
     menuBtn.setAttribute('aria-expanded', String(open));
     menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     nav.classList.toggle('is-open', open);
+    backdrop.classList.toggle('is-open', open);
+    document.body.classList.toggle('menu-open', open);
+    if (open) nav.focus({ preventScroll: true });
+    else menuBtn.focus({ preventScroll: true });
   };
-  menuBtn.addEventListener('click', () => setOpen(menuBtn.getAttribute('aria-expanded') !== 'true'));
+  menuBtn.addEventListener('click', () => setOpen(!isOpen()));
+  backdrop.addEventListener('click', () => setOpen(false));
   nav.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+  // Close if the screen grows to desktop width while open
+  matchMedia('(min-width: 1081px)').addEventListener('change', e => { if (e.matches) setOpen(false); });
 }
 
 // Reveal on scroll

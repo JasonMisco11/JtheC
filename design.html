@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,50;1,9..144,400..500,50&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/v2.css?v=9">
+    <link rel="stylesheet" href="css/v2.css?v=13">
 </head>
 
 <body>
@@ -29,7 +29,8 @@
                     <li><a href="design.html" aria-current="page">Design</a></li>
                     <li><a href="mentorship.html">Mentorship</a></li>
                     <li><a href="contact.html">Contact</a></li>
-                </ul>
+                  <li class="nav__extra"><a href="contact.html" class="btn btn--solid">Work With Me</a></li>
+      </ul>
             </nav>
             <a href="contact.html" class="btn btn--solid header__cta">Work With Me</a>
             <button class="menu-btn" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -49,9 +50,13 @@
                         <a href="contact.html?type=design" class="btn btn--ghost">Enquire About a Project</a>
                     </div>
                 </div>
-                <div class="page-hero__media">
-                    <div class="hero__sun" aria-hidden="true"></div>
-                    <div class="hero__arch"><img src="public/GD/ctb-ep3-artwork.jpg" alt="Episode artwork for Conversations That Build being designed on a tablet" style="object-position:50% 45%" fetchpriority="high"></div>
+                <div class="design-collage" aria-label="A selection of Janelle's design work">
+                    <span class="design-collage__label">Brand · Campaign · Visual</span>
+                    <div class="design-collage__a"><img src="public/ctb-ep1.jpg" alt="Conversations That Build, Episode 1 artwork designed by Janelle" fetchpriority="high"></div>
+                    <div class="design-collage__b"><img src="public/GD/ctb-ep3-artwork.jpg" alt="Episode 3 artwork in progress on a tablet" style="object-position:50% 40%"></div>
+                    <div class="design-collage__swatches" aria-hidden="true">
+                        <i style="background:#C23D0C"></i><i style="background:#E85E00"></i><i style="background:#FFA309"></i><i style="background:#743306"></i><i style="background:#ECD8B6"></i>
+                    </div>
                 </div>
             </div>
         </section>
@@ -63,6 +68,7 @@
                         <h2 class="display h2">What I <em>design</em></h2>
                     </div>
                 </div>
+                <p class="swipe-hint" aria-hidden="true">Swipe</p>
                 <div class="tiles ">
                     <div class="tile reveal"><span class="tile__num">01</span>
                         <h3 class="tile__title">Brand identity</h3>
@@ -91,19 +97,21 @@
                         <h2 class="display h2">Recent projects</h2>
                     </div>
                 </div>
-                <div class="gallery">
-                    <figure class="is-wide reveal">
-                        <div class="gallery__img"><img src="public/ctb-ep1.jpg" alt="Conversations That Build, Episode 1 thumbnail" loading="lazy"></div>
-                        <figcaption><b>Conversations That Build</b><span>Podcast episode artwork</span></figcaption>
-                    </figure>
-                    <figure class="reveal">
-                        <div class="gallery__img"><img src="public/GD/ctb-ep3-artwork.jpg" alt="Episode 3 artwork in progress on a tablet" style="object-position:50% 45%" loading="lazy"></div>
-                        <figcaption><b>After Graduation 2026</b><span>Episode artwork, in progress</span></figcaption>
-                    </figure>
-                    <!-- <figure class="reveal"><div class="gallery__img ph-img">Project image</div><figcaption><b>Project title</b><span>Brand identity</span></figcaption></figure>
+                <div class="work-feature">
+                    <a href="https://youtu.be/Y8PCHY_C7FA" target="_blank" rel="noopener" class="work-card work-card--main reveal">
+                        <span class="work-card__img"><img src="public/ctb-ep1.jpg" alt="Conversations That Build, Episode 1 thumbnail" loading="lazy"></span>
+                        <span class="work-card__cap"><b>Conversations That Build</b><span>Podcast identity &amp; episode artwork</span></span>
+                    </a>
+                    <a href="https://www.instagram.com/convos_that_build/" target="_blank" rel="noopener" class="work-card work-card--side reveal">
+                        <span class="work-card__img"><img src="public/GD/ctb-ep3-artwork.jpg" alt="Episode 3 artwork in progress on a tablet" style="object-position:50% 40%" loading="lazy"></span>
+                        <span class="work-card__cap"><b>After Graduation 2026</b><span>Episode artwork, in progress</span></span>
+                    </a>
+                </div>
+                <p class="reveal" style="margin-top:22px;font-size:15px;color:var(--text-soft)">More projects coming soon. <a href="https://www.instagram.com/janellethecreative/" target="_blank" rel="noopener" class="link-arrow">See recent work on Instagram ↗</a></p>
+                <!-- Add more projects as work-card links inside .work-feature (or a .gallery row) when Janelle sends them.
+      <figure class="reveal"><div class="gallery__img ph-img">Project image</div><figcaption><b>Project title</b><span>Brand identity</span></figcaption></figure>
       <figure class="reveal"><div class="gallery__img ph-img">Project image</div><figcaption><b>Project title</b><span>Campaign</span></figcaption></figure>
       <figure class="reveal"><div class="gallery__img ph-img">Project image</div><figcaption><b>Project title</b><span>Visual design</span></figcaption></figure> -->
-                </div>
                 <!-- <div style="margin-top:20px">
                     <div class="ph-note"><strong>Placeholder · Portfolio</strong>Which projects to feature, and whether the Janelle the Creative, Books by JC and The Complete Woman logos are Janelle's own design work.</div>
                 </div> -->
@@ -187,7 +195,7 @@
         </div>
     </footer>
 
-    <script src="js/v2.js?v=8" defer></script>
+    <script src="js/v2.js?v=13" defer></script>
 </body>
 
 </html>
