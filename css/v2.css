@@ -375,6 +375,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .footer__brand p { margin-top: 18px; font-size: 15px; max-width: 22em; color: #CDB39D; }
 .footer__email { display: inline-block; margin-top: 14px; font-size: 15px; color: var(--sunshine); border-bottom: 1px solid rgba(255, 163, 9, .4); padding-bottom: 1px; word-break: break-all; }
 .footer__email:hover { color: #fff; }
+.footer__brand .footer__email { display: table; }
+.footer__brand .footer__email + .footer__email { margin-top: 8px; }
 .footer h4 { margin: 0 0 14px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--sunshine); font-weight: 500; }
 .footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 15px; }
 .footer a:hover { color: #fff; }
