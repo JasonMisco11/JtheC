@@ -586,7 +586,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .aside-card + .aside-card { margin-top: 16px; }
 .aside-card h3 { font-family: var(--display); font-weight: 500; font-size: 22px; color: var(--ink); margin-bottom: 12px; }
 .aside-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 15px; }
-.aside-card a { color: var(--red-orange); border-bottom: 1px solid rgba(194, 61, 12, .3); }
+.aside-card a { display: inline-block; padding: 6px 0 2px; color: var(--red-orange); border-bottom: 1px solid rgba(194, 61, 12, .3); }
 .aside-card .socials a { border: 1px solid var(--line); color: var(--ink); }
 .aside-card .socials a:hover { color: #fff; }
 
